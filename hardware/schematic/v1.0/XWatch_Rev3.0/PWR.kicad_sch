@@ -3057,6 +3057,16 @@
 		)
 		(uuid "0c1045b5-5eef-4581-a3ce-211728666a4f")
 	)
+	(text "电池电量计芯片"
+		(exclude_from_sim no)
+		(at 203.454 109.728 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5e4bce3d-01be-4168-a5a5-a6ccf799ffa4")
+	)
 	(text "ILIMIT=NTC 分压供电端"
 		(exclude_from_sim no)
 		(at 62.23 85.344 0)
@@ -3077,7 +3087,7 @@
 		)
 		(uuid "6d220be8-8530-46f7-9fa1-23f13b0aff96")
 	)
-	(text "1.8V"
+	(text "1.8V LDO"
 		(exclude_from_sim no)
 		(at 181.61 150.622 0)
 		(effects
@@ -3097,9 +3107,9 @@
 		)
 		(uuid "b91a1426-84f2-4084-857e-38d99f7e243f")
 	)
-	(text "3.3V"
+	(text "3.3V LDO"
 		(exclude_from_sim no)
-		(at 211.836 62.992 0)
+		(at 205.232 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
