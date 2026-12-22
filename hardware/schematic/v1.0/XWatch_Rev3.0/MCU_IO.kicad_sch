@@ -9295,6 +9295,18 @@
 		(uuid "4dce4e78-f0d1-44e2-b3c5-e02eec85e2ba")
 	)
 	(rectangle
+		(start 16.51 156.21)
+		(end 60.96 194.31)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8b335295-06a2-4300-9251-58024a9cbf28")
+	)
+	(rectangle
 		(start 337.82 100.33)
 		(end 402.59 146.05)
 		(stroke
@@ -9971,6 +9983,18 @@
 			)
 		)
 		(uuid "afeebbe6-ccee-42ba-bb44-e035abd960df")
+	)
+	(text "NFC"
+		(exclude_from_sim no)
+		(at 19.558 162.56 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b0d85961-ecf5-405d-9b38-16eae9473efa")
 	)
 	(text "PF5"
 		(exclude_from_sim no)

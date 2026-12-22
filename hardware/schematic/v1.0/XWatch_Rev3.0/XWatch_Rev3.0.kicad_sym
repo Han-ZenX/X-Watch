@@ -1012,7 +1012,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 27.94 25.4 180)
 				(length 5.08)
 				(name "VIO18_[A7]"
@@ -1030,7 +1030,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin power_out line
 				(at -27.94 10.16 0)
 				(length 5.08)
 				(name "VCORE_[A8]"
@@ -1084,7 +1084,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 27.94 27.94 180)
 				(length 5.08)
 				(name "AVDD18_TCXO_[B6]"
@@ -1156,7 +1156,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 27.94 22.86 180)
 				(length 5.08)
 				(name "VRF_[C4]"
@@ -1228,7 +1228,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 27.94 17.78 180)
 				(length 5.08)
 				(name "VRTC_[C9]"
@@ -1552,7 +1552,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 27.94 20.32 180)
 				(length 5.08)
 				(name "VSRAM_[F7]"

@@ -980,7 +980,7 @@
 		)
 	)
 	(sheet
-		(at 90.17 143.51)
+		(at 30.48 146.05)
 		(size 16.51 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -996,7 +996,7 @@
 		)
 		(uuid "264efcd2-8ad2-44c6-bba5-c98558ec6061")
 		(property "Sheetname" "NFC"
-			(at 90.17 142.7984 0)
+			(at 30.48 145.3384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1007,7 +1007,7 @@
 			)
 		)
 		(property "Sheetfile" "NFC.kicad_sch"
-			(at 90.17 160.6046 0)
+			(at 30.48 163.1446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1835,6 +1835,52 @@
 			(project "XWatch_Rev3.0"
 				(path "/64425c00-526a-4829-b8a6-ed1dc1b19578"
 					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87.63 143.51)
+		(size 19.05 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f5fa3869-a949-45c4-b837-39df07b01aee")
+		(property "Sheetname" "GNSS"
+			(at 87.63 142.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GNSS.kicad_sch"
+			(at 87.63 164.4146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "XWatch_Rev3.0"
+				(path "/64425c00-526a-4829-b8a6-ed1dc1b19578"
+					(page "11")
 				)
 			)
 		)
